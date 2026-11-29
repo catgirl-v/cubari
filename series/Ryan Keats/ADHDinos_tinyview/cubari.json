@@ -4300,6 +4300,23 @@
                 ]
             },
             "last_updated": 1795799160
+        },
+        "234": {
+            "title": "Selective listening",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/11/28/selective-listening/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/28/selective-listening/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/28/selective-listening/3-1795976467450.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/28/selective-listening/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/28/selective-listening/5.jpg",
+                    {
+                        "description": "I used to think I may be a teeny bit deaf until I learned about Auditory Processing Disorder",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=I+used+to+think+I+may+be+a+%0Ateeny+bit+deaf+until+I+learned+%0Aabout+Auditory+Processing+%0ADisorder"
+                    }
+                ]
+            },
+            "last_updated": 1795977000
         }
     }
 }
