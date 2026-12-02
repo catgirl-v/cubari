@@ -4317,6 +4317,24 @@
                 ]
             },
             "last_updated": 1795977000
+        },
+        "235": {
+            "title": "Habit-forming",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/11/30/habit-forming/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/30/habit-forming/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/30/habit-forming/2.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/30/habit-forming/3.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/30/habit-forming/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/11/30/habit-forming/5.jpg",
+                    {
+                        "description": "I also kinda hate the way it takes so much for me to establish habits, but they fall apart so easily. A weekend away from the routine usually puts me back to square one",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=I+also+kinda+hate+the+way+%0Ait+takes+so+much+for+me+to+%0Aestablish+habits%2C+but+they+%0Afall+apart+so+easily.+A+weekend+%0Aaway+from+the+routine+usually+%0Aputs+me+back+to+square+one"
+                    }
+                ]
+            },
+            "last_updated": 1796141700
         }
     }
 }
