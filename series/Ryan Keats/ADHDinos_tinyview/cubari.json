@@ -4371,6 +4371,24 @@
                 ]
             },
             "last_updated": 1796591400
+        },
+        "238": {
+            "title": "Brain Cow",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/12/07/brain-cow/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/07/brain-cow/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/07/brain-cow/2.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/07/brain-cow/3.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/07/brain-cow/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/07/brain-cow/5.jpg",
+                    {
+                        "description": "I'm either envious or terrified, not sure.",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=I%27m+either+envious+or+terrified%2C+%0Anot+sure."
+                    }
+                ]
+            },
+            "last_updated": 1796750700
         }
     }
 }
