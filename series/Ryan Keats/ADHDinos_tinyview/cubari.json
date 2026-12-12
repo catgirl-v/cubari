@@ -4389,6 +4389,24 @@
                 ]
             },
             "last_updated": 1796750700
+        },
+        "239": {
+            "title": "Self-Regulation",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/12/10/self-regulation/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/10/self-regulation/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/10/self-regulation/2.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/10/self-regulation/3.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/10/self-regulation/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/10/self-regulation/5.jpg",
+                    {
+                        "description": "I'm not sure he's the best guy for the job",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=I%27m+not+sure+he%27s+the+best+%0Aguy+for+the+job"
+                    }
+                ]
+            },
+            "last_updated": 1797012900
         }
     }
 }
