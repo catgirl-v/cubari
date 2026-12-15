@@ -28,7 +28,7 @@ except FileNotFoundError:
 def iter_feed():
     page = 1
     while True:
-        feed = feedparser.parse(f"https://ruridragon.com/feed/atom?paged={page}", sanitize_html=False)
+        feed = feedparser.parse(f"https://w2.ruridragon.com/feed/atom/?paged={page}", sanitize_html=False)
         if not feed.entries:
             break
 
