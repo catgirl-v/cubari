@@ -4407,6 +4407,24 @@
                 ]
             },
             "last_updated": 1797012900
+        },
+        "240": {
+            "title": "In plain sight",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/12/13/in-plain-sight/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/13/in-plain-sight/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/13/in-plain-sight/2.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/13/in-plain-sight/3.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/13/in-plain-sight/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/13/in-plain-sight/5.jpg",
+                    {
+                        "description": "Finally, a cause I can get behind",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=Finally%2C+a+cause+I+can+get+%0Abehind"
+                    }
+                ]
+            },
+            "last_updated": 1797267360
         }
     }
 }
