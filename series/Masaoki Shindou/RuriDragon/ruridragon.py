@@ -38,10 +38,8 @@ def iter_feed():
         page += 1
 
 for p in iter_feed():
-    parsed_id = urlparse.urlparse(p.id)
-    id_query = urlparse.parse_qs(parsed_id.query)
-    post_id = id_query["p"][0]
-    if post_id in chapters:
+    atom_id = p.id
+    if atom_id in chapters:
         break
 
     b = bs4.BeautifulSoup(p.content[0].value, "lxml")
@@ -50,7 +48,7 @@ for p in iter_feed():
 
     published = iso8601_to_unix(p.published)
     updated = iso8601_to_unix(p.updated)
-    chapters[post_id] = {
+    chapters[atom_id] = {
         "title": p.title,
         "groups": {
             "Shueisha": urls,
@@ -58,7 +56,7 @@ for p in iter_feed():
         "last_updated": max(published, updated),
     }
 
-chapters = dict(sorted(chapters.items(), key=lambda kv: int(kv[0])))
+chapters = dict(sorted(chapters.items(), key=lambda kv: int(kv[1]["last_updated"])))
 save_json(chapters, chapters_file)
 
 chapters = {str(n): c for n, (_, c) in enumerate(chapters.items(), start=1)}
