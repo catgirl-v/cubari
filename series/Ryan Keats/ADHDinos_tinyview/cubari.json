@@ -4443,6 +4443,24 @@
                 ]
             },
             "last_updated": 1797442020
+        },
+        "242": {
+            "title": "Common Ground",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/12/19/common-ground/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/19/common-ground/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/19/common-ground/2.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/19/common-ground/3.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/19/common-ground/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/19/common-ground/5.jpg",
+                    {
+                        "description": "Negotiations are going well",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=Negotiations+are+going+well"
+                    }
+                ]
+            },
+            "last_updated": 1797794400
         }
     }
 }
