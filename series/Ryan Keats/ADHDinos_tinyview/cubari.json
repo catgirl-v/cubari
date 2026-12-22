@@ -4461,6 +4461,24 @@
                 ]
             },
             "last_updated": 1797794400
+        },
+        "243": {
+            "title": "Recognizing successes? ",
+            "groups": {
+                "ADHDinos": [
+                    "https://cdn.tinyview.com/adhdinos/2026/12/21/recognizing-successes/banner.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/21/recognizing-successes/1.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/21/recognizing-successes/2.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/21/recognizing-successes/3.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/21/recognizing-successes/4.jpg",
+                    "https://cdn.tinyview.com/adhdinos/2026/12/21/recognizing-successes/5.jpg",
+                    {
+                        "description": "Best to just ignore that, probably",
+                        "src": "https://fake-images-please.vercel.app/1500x2126/ffffff/000000/?font=noto&font_size=42&text=Best+to+just+ignore+that%2C+%0Aprobably"
+                    }
+                ]
+            },
+            "last_updated": 1797964200
         }
     }
 }
